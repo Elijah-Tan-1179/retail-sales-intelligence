@@ -23,8 +23,8 @@ node_modules/
 dist/
 
 # Environment variables and secrets
-.venv
-.venv.*
+.env
+.env.*
 
 # Database dumps
 *.dump
