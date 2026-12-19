@@ -1,0 +1,43 @@
+# Datasets
+/data/raw/*
+/data/processed/*
+!/data/raw/.gitkeep
+!/data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Java / Spring Boot
+target/
+build/
+.gradle/
+*.class
+
+# Frontend
+node_modules/
+dist/
+
+# Environment variables and secrets
+.venv
+.venv.*
+
+# Database dumps
+*.dump
+*.sql.gz
+
+# Logs
+*.log
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
